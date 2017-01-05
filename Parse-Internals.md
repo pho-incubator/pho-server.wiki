@@ -1,1 +1,2 @@
-**src/Routers** critical
+* **src/Routers** critical
+* all routers extend **ClassesRouter**
