@@ -32,5 +32,5 @@
             this.route('POST', '/requestPasswordReset', req => { return this.handleResetRequest(req); })
         }
     }
-
+    
     export default UsersRouter;
