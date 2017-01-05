@@ -7,7 +7,6 @@
             return super.handleFind(req);
         }
         // handleGet 
-  
         handleCreate(req) {
             const data = deepcopy(req.body);
             req.body = data;
@@ -15,11 +14,8 @@
 
             return super.handleCreate(req);
         }
-
         // handleUpdate, handleDelete
-
         // ...
-
         mountRoutes() {
             this.route('GET', '/users', req => { return this.handleFind(req); });
             this.route('POST', '/users', req => { return this.handleCreate(req); });
